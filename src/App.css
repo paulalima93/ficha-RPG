@@ -1,0 +1,106 @@
+
+.rpg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.rpg-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+  max-width: 900px;
+}
+
+@media (max-width: 768px) {
+  .rpg-layout { grid-template-columns: 1fr; }
+}
+
+.painel {
+  background-color: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.titulo-painel {
+  margin-top: 0;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 15px;
+  color: #38bdf8;
+}
+
+.grupo-input { margin-bottom: 20px; }
+.grupo-input label { display: block; margin-bottom: 8px; color: #94a3b8; font-size: 0.9rem; }
+
+.input-texto, .input-select {
+  width: 100%;
+  padding: 12px;
+  background-color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.input-texto:focus, .input-select:focus {
+  border-color: #38bdf8;
+  outline: none;
+}
+
+.cabecalho-pontos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #334155;
+}
+
+.tag-pontos {
+  background-color: #38bdf833;
+  color: #38bdf8;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.tag-pontos.esgotado { background-color: #ef444433; color: #ef4444; }
+
+.slider-linha { margin-bottom: 15px; }
+.slider-info { display: flex; justify-content: space-between; margin-bottom: 5px; font-size: 0.9rem; }
+.input-range { width: 100%; cursor: pointer; }
+
+
+.ficha-centro { text-align: center; }
+.icone-classe { font-size: 4rem; margin-bottom: 10px; }
+.nome-heroi { font-size: 2rem; margin: 0 0 5px 0; text-transform: uppercase; letter-spacing: 2px; }
+.texto-classe { color: #94a3b8; font-weight: bold; text-transform: uppercase; margin-bottom: 30px; letter-spacing: 1px; }
+
+
+.area-status {
+  background-color: #0f172a88;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #33415588;
+  text-align: left;
+}
+
+.status-linha { margin-bottom: 15px; }
+.status-info { display: flex; justify-content: space-between; font-size: 0.8rem; color: #94a3b8; text-transform: uppercase; margin-bottom: 5px; }
+.barra-fundo { width: 100%; height: 12px; background-color: #0f172a; border-radius: 10px; overflow: hidden; }
+.barra-preenchimento { height: 100%; border-radius: 10px; transition: width 0.3s ease; }
+
+.bg-forca { background-color: #ef4444; } /* Vermelho */
+.bg-agilidade { background-color: #22c55e; } /* Verde */
+.bg-inteligencia { background-color: #a855f7; } /* Roxo */
+
+.range-forca { accent-color: #ef4444;}
+.range-agilidade { accent-color: #22c55e;}
+.range-inteligencia { accent-color: #a855f7;}
